@@ -1,4 +1,4 @@
-#Credits : https://github.com/sudemms/qu4rk-vynoxofgod
+#Credits : https://github.com/merthacek/VynoxOfGod-sms.git
 import subprocess, sys, os
 
 try:
